@@ -1,0 +1,59 @@
+{
+  "schema": "1.0",
+  "term": "2026-2027-1",
+  "room": "TEST-ISAD",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T13:20:45.564Z",
+  "archiveBy": "teacher:e50fd72f",
+  "privacy": "完整学号不入仓；sid_hash = 加盐 SHA-256 前 12 位；盐值仅存教师本机",
+  "counts": {
+    "roster": 7,
+    "attendance": 4,
+    "danmaku": 0,
+    "questions": 2,
+    "answers": 0,
+    "audit": 1
+  },
+  "files": [
+    {
+      "name": "manifest.json",
+      "format": "json",
+      "desc": "归档元信息与各文件计数"
+    },
+    {
+      "name": "roster.json",
+      "format": "json",
+      "desc": "课堂名单快照（已脱敏，无完整学号）"
+    },
+    {
+      "name": "attendance.csv",
+      "format": "csv",
+      "desc": "考勤流水（按日期时间追加，不覆盖）"
+    },
+    {
+      "name": "danmaku.json",
+      "format": "json",
+      "desc": "课堂弹幕（仅 visible 记录）"
+    },
+    {
+      "name": "questions.json",
+      "format": "json",
+      "desc": "随堂题目快照（含正确答案，教师侧权威）"
+    },
+    {
+      "name": "answers.csv",
+      "format": "csv",
+      "desc": "答卷明细（sid_hash 可连接）"
+    },
+    {
+      "name": "stats.csv",
+      "format": "csv",
+      "desc": "每题统计（人数、占比、正确率）"
+    },
+    {
+      "name": "audit.jsonl",
+      "format": "jsonl",
+      "desc": "敏感操作审计留痕"
+    }
+  ]
+}
