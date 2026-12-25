@@ -1,0 +1,2 @@
+{"ts":"2026-12-25T09:19:12.539Z","actor":"teacher:宫","action":"rollcall.pick","target_id":"****0002","result":"ok","round":1,"seed":192203088,"seedSource":"TEST-ISAD|2026-12-25|1"}
+{"ts":"2026-12-25T09:19:35.521Z","actor":"teacher:宫","action":"roster.upload","target_id":"选课名单.json","result":"ok","bytes":2358}
