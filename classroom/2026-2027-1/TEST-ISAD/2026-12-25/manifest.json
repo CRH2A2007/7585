@@ -3,7 +3,7 @@
   "term": "2026-2027-1",
   "room": "TEST-ISAD",
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T09:20:02.044Z",
+  "generatedAt": "2026-12-25T09:21:09.419Z",
   "archiveBy": "teacher:2cbdd250",
   "privacy": "完整学号不入仓；sid_hash = 加盐 SHA-256 前 12 位；盐值仅存教师本机",
   "counts": {
@@ -12,7 +12,7 @@
     "danmaku": 0,
     "questions": 4,
     "answers": 0,
-    "audit": 2
+    "audit": 3
   },
   "files": [
     {
