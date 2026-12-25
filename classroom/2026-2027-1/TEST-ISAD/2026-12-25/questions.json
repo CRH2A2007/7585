@@ -1,0 +1,62 @@
+{
+  "schema": "1.0",
+  "room": "TEST-ISAD",
+  "items": [
+    {
+      "id": 2,
+      "room": "TEST-ISAD",
+      "stem": "熊梓淇帅否",
+      "options": [
+        "帅",
+        "很帅",
+        "帅呆了",
+        "王争帅"
+      ],
+      "explanation": "",
+      "published": true,
+      "created_at": "2026-12-19T08:24:24.316Z"
+    },
+    {
+      "id": 3,
+      "room": "TEST-ISAD",
+      "stem": "熊梓淇帅不帅？",
+      "options": [
+        "帅",
+        "很帅",
+        "非常帅",
+        "王争帅"
+      ],
+      "explanation": "",
+      "published": true,
+      "created_at": "2026-12-19T11:51:31.992Z"
+    },
+    {
+      "id": 4,
+      "room": "TEST-ISAD",
+      "stem": "陈谷霖生日快乐",
+      "options": [
+        "快乐",
+        "蛋糕",
+        "早日脱单",
+        "帅"
+      ],
+      "explanation": "",
+      "published": true,
+      "created_at": "2026-12-19T13:21:54.925Z"
+    },
+    {
+      "id": 5,
+      "room": "TEST-ISAD",
+      "stem": "今天星期几？",
+      "options": [
+        "周一",
+        "周二",
+        "疯狂星期四",
+        "周八"
+      ],
+      "explanation": "",
+      "published": true,
+      "created_at": "2026-12-21T15:40:46.869Z"
+    }
+  ]
+}
