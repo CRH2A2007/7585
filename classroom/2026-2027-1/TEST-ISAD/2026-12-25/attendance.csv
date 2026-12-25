@@ -1,0 +1,6 @@
+﻿date_time,room,sid_hash,sid_mask,status,note,actor
+2026-12-18T12:26:44.210Z,TEST-ISAD,4a57acc93224,****0001,缺勤,,teacher
+2026-12-18T12:26:48.151Z,TEST-ISAD,6ac78d30c4f8,****0002,早退,,teacher
+2026-12-18T12:26:50.138Z,TEST-ISAD,d0141ad07749,****0003,请假,,teacher
+2026-12-18T12:26:54.767Z,TEST-ISAD,332dd5d3400d,****0004,迟到,,teacher
+2026-12-25T09:18:57.153Z,TEST-ISAD,2cbb42992d6b,****9006,早退,,teacher
